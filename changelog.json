@@ -1,5 +1,9 @@
 [
   {
+    "date": "2026-12-08",
+    "summary": "Weekly layoffs data refresh and uptime monitoring snapshots deployed across tracker and portfolio."
+  },
+  {
     "date": "2026-12-06",
     "summary": "Market report generated for 2026-12-05; uptime monitoring and changelog updated."
   },
@@ -114,9 +118,5 @@
   {
     "date": "2026-11-06",
     "summary": "Market report for 2026-11-05 generated and uptime monitoring snapshots updated."
-  },
-  {
-    "date": "2026-11-05",
-    "summary": "Market report for 2026-11-04 generated and AI changelog updated."
   }
 ]
