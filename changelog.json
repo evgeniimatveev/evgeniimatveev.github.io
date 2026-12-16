@@ -1,6 +1,10 @@
 [
   {
     "date": "2026-12-16",
+    "summary": "Market report generated for 2026-12-16; uptime monitoring and changelog updated."
+  },
+  {
+    "date": "2026-12-16",
     "summary": "Market pulse analysis updated with 2026-12-15 market report data."
   },
   {
@@ -114,9 +118,5 @@
   {
     "date": "2026-11-15",
     "summary": "Market report generated for 2026-11-14; uptime snapshots and AI changelog updated."
-  },
-  {
-    "date": "2026-11-14",
-    "summary": "Market report for 2026-11-13 generated; portfolio uptime snapshots and AI changelog updated."
   }
 ]
