@@ -1,5 +1,9 @@
 [
   {
+    "date": "2026-12-24",
+    "summary": "Market report generated for 2026-12-23; portfolio uptime snapshots and AI changelog updated."
+  },
+  {
     "date": "2026-12-23",
     "summary": "Market report generated for 2026-12-22; uptime monitoring and AI changelog updated."
   },
@@ -114,9 +118,5 @@
   {
     "date": "2026-11-24",
     "summary": "Deployed uber-driver-analytics to Streamlit Cloud with Neon PostgreSQL; enhanced keepalive monitoring for crash detection."
-  },
-  {
-    "date": "2026-11-22",
-    "summary": "Market report for 2026-11-21 published; portfolio uptime monitoring and AI changelog updated."
   }
 ]
