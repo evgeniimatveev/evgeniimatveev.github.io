@@ -1,5 +1,9 @@
 [
   {
+    "date": "2026-12-25",
+    "summary": "Market report generated for 2026-12-24; uptime snapshots and AI changelog updated on portfolio site."
+  },
+  {
     "date": "2026-12-24",
     "summary": "Market report generated for 2026-12-23; portfolio uptime snapshots and AI changelog updated."
   },
@@ -114,9 +118,5 @@
   {
     "date": "2026-11-24",
     "summary": "Deployed drift detection pipeline with neon-data-diff; added per-PR dbt CI with Neon branch testing; pinned dbt-core 1.12."
-  },
-  {
-    "date": "2026-11-24",
-    "summary": "Deployed uber-driver-analytics to Streamlit Cloud with Neon PostgreSQL; enhanced keepalive monitoring for crash detection."
   }
 ]
